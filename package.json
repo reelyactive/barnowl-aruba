@@ -14,7 +14,7 @@
     "WebSocket",
     "raddec"
   ],
-  "version": "1.7.1",
+  "version": "1.7.2",
   "engines": {
     "node": ">=18.0.0"
   },
@@ -32,9 +32,9 @@
   },
   "dependencies": {
     "advlib-identifier": ">=0.1.0",
-    "protobufjs": "^7.5.4",
-    "raddec": ">=0.6.1",
-    "ws": "^8.18.3"
+    "protobufjs": "^7.6.6",
+    "raddec": ">=0.6.2",
+    "ws": "^8.23.4"
   },
   "devDependencies": {},
   "bugs": {
